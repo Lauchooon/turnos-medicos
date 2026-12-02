@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turnos Médicos</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Turnos Médicos</h1>
+    <p class="version">v0.1</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Nuevo turno</h2>
+      <form id="form-turno">
+        <label>Paciente
+          <input type="text" id="paciente">
+        </label>
+        <label>Especialidad
+          <select id="especialidad">
+            <option value="Clínica médica">Clínica médica</option>
+            <option value="Pediatría">Pediatría</option>
+            <option value="Cardiología">Cardiología</option>
+            <option value="Traumatología">Traumatología</option>
+          </select>
+        </label>
+        <label>Fecha
+          <input type="date" id="fecha">
+        </label>
+        <label>Hora
+          <input type="time" id="hora">
+        </label>
+        <button type="submit">Agregar turno</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Listado de turnos</h2>
+      <table>
+        <thead>
+          <tr><th>Paciente</th><th>Especialidad</th><th>Fecha</th><th>Hora</th></tr>
+        </thead>
+        <tbody id="tabla-turnos"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
